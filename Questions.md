@@ -17,3 +17,10 @@ FROM Person p
 LEFT JOIN Address a on a.personId=p.personId;
 ```
 
+176. Second Highest Salary
+```
+SELECT MAX(salary) as SecondHighestSalary FROM 
+Employee WHERE salary < (SELECT MAX(salary) FROM Employee)
+ORDER by salary DESC;
+```
+
