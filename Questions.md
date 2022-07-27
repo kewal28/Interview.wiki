@@ -5,3 +5,15 @@
 
 * LeetCode Question No. 9 [Click Here](https://leetcode.com/problems/palindrome-number/).
 * Solution: [Answer](https://github.com/kewal28/Interview/blob/main/Questions/PalindromeNumber.java)
+
+## Database
+
+175. Combine Two Tables
+
+```
+SELECT 
+firstName, lastName, city, state
+FROM Person p
+LEFT JOIN Address a on a.personId=p.personId;
+```
+
